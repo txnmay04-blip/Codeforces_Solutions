@@ -7,6 +7,8 @@ My practice for Codeforces contests using C++.
 ### Problem 1
 - [34B - Sale](./34Bsale)
 
+### Problem 2
+Coming soon...
 ## 900 Rated Problems
 
 Coming soon...
