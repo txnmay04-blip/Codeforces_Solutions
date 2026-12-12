@@ -1,2 +1,2 @@
-# DSAinC-
-My Data Structures and Algorithms practice in C++
+# Codeforces_Solutions
+My Practice for Codeforces Contests.
