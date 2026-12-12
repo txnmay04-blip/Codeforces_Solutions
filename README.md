@@ -5,8 +5,7 @@ My practice for Codeforces contests using C++.
 ## 800 Rated Problems
 
 ### Problem 1
-- [34B - Sale](./34B_Sale.cpp
-- Solution: 34Bsale.cpp
+- [34B - Sale](./34Bsale)
 
 ## 900 Rated Problems
 
